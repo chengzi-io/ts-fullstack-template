@@ -213,13 +213,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.21)
+        version: 2.1.11(hono@4.13.26)
       '@hono/otel':
         specifier: 1.4.0
-        version: 1.4.0(hono@4.13.21)
+        version: 1.4.0(hono@4.13.26)
       '@hono/trpc-server':
         specifier: ^0.4.2
-        version: 0.4.2(@trpc/server@11.31.2(@types/ws@8.18.1)(typescript@7.0.2))(hono@4.13.21)
+        version: 0.4.2(@trpc/server@11.31.2(@types/ws@8.18.1)(typescript@7.0.2))(hono@4.13.26)
       '@libsql/client':
         specifier: ^0.18.0
         version: 0.18.0
@@ -251,8 +251,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/kernel
       hono:
-        specifier: ^4.13.21
-        version: 4.13.21
+        specifier: ^4.13.26
+        version: 4.13.26
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -3578,6 +3578,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -3781,8 +3782,8 @@ packages:
   help-me@5.0.0:
     resolution: {integrity: sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==}
 
-  hono@4.13.21:
-    resolution: {integrity: sha512-h9UsguqfVk4kjUwLvQpHOmOaJpW10jz9lp8bvKUUa04wJG/fabKFBqXZ06D6LFaeKQZtUZRVeg0gfkTTEsX7Mw==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   hookable@6.1.2:
@@ -5896,20 +5897,20 @@ snapshots:
 
   '@fontsource-variable/dm-sans@5.3.0': {}
 
-  '@hono/node-server@2.1.11(hono@4.13.21)':
+  '@hono/node-server@2.1.11(hono@4.13.26)':
     dependencies:
-      hono: 4.13.21
+      hono: 4.13.26
 
-  '@hono/otel@1.4.0(hono@4.13.21)':
+  '@hono/otel@1.4.0(hono@4.13.26)':
     dependencies:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/semantic-conventions': 1.43.0
-      hono: 4.13.21
+      hono: 4.13.26
 
-  '@hono/trpc-server@0.4.2(@trpc/server@11.31.2(@types/ws@8.18.1)(typescript@7.0.2))(hono@4.13.21)':
+  '@hono/trpc-server@0.4.2(@trpc/server@11.31.2(@types/ws@8.18.1)(typescript@7.0.2))(hono@4.13.26)':
     dependencies:
       '@trpc/server': 11.31.2(@types/ws@8.18.1)(typescript@7.0.2)
-      hono: 4.13.21
+      hono: 4.13.26
 
   '@hookform/resolvers@7.0.9(@standard-schema/spec@1.1.0)(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.92.0(@types/react@19.3.0)(react@19.3.1))(zod@4.6.7)':
     dependencies:
@@ -7669,7 +7670,7 @@ snapshots:
 
   help-me@5.0.0: {}
 
-  hono@4.13.21: {}
+  hono@4.13.26: {}
 
   hookable@6.1.2: {}
 
